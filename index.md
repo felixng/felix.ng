@@ -6,7 +6,9 @@ subclass: post page bio
 navigation: true
 ---
 Builder of random things, usually found in London, sometimes in Hong Kong, and Kyoto. Passionate about a lot of things. 
-Strong believer of side projects and indie businesses. Check out what I am working on [now](/now) 💡
+Strong believer of side projects and indie businesses. 
+
+Check out what I am working on [now](/now) 💡
 
 #### 💻 Work
 
