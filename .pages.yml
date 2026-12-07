@@ -1,0 +1,177 @@
+# Pages CMS configuration — https://pagescms.org/docs/configuration/
+# Open the editor at https://app.pagescms.org and pick the felixng/felix.ng repo.
+
+media:
+  input: assets/images
+  # The theme prepends site.baseurl ("/") to image paths, so no leading slash here.
+  output: assets/images
+
+settings:
+  content:
+    # Keep front matter keys that aren't listed below (theme keys like class/subclass)
+    merge: true
+
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, tags]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+        options:
+          time: true
+          format: "yyyy-MM-dd HH:mm:ss"
+      - name: cover
+        label: Cover image
+        type: image
+      - name: tags
+        type: string
+        list: true
+      - name: author
+        type: select
+        default: ghost
+        options:
+          values: [ghost]
+      - name: body
+        label: Content
+        type: rich-text
+      # Theme plumbing: hidden from the form, filled in on new posts
+      - name: layout
+        type: string
+        hidden: true
+        default: post
+      - name: current
+        type: string
+        hidden: true
+        default: post
+      - name: navigation
+        type: boolean
+        hidden: true
+        default: true
+      - name: class
+        type: string
+        hidden: true
+        default: post-template
+
+  - name: now
+    label: Now updates
+    description: index.md is the live /now page; dated files are older updates.
+    type: collection
+    path: now
+    filename: "{day}{month}{year}.md"
+    view:
+      fields: [title, date]
+      primary: title
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+        options:
+          format: "dd/MM/yyyy"
+      - name: body
+        label: Content
+        # Plain Markdown editor: keeps kramdown extras like {:target="_blank"} intact
+        type: code
+        options:
+          language: markdown
+      - name: layout
+        type: string
+        hidden: true
+        default: page
+      - name: current
+        type: string
+        hidden: true
+        default: now
+      - name: navigation
+        type: boolean
+        hidden: true
+        default: true
+      - name: class
+        type: string
+        hidden: true
+        default: clean-template
+      - name: subclass
+        type: string
+        hidden: true
+        default: post page
+
+  - name: home
+    label: Home page
+    type: file
+    path: index.md
+    fields:
+      - name: body
+        label: Content
+        # Plain Markdown editor: keeps kramdown extras like {:target="_blank"} intact
+        type: code
+        options:
+          language: markdown
+
+  - name: navigation
+    label: Navigation
+    type: file
+    path: _data/navigation.yml
+    list: true
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: url
+        label: URL
+        type: string
+        required: true
+        description: Site path like /now, or a full https:// link
+      - name: external
+        label: Open in new tab
+        type: boolean
+
+  - name: author
+    label: Author profile
+    type: file
+    path: _data/authors.yml
+    fields:
+      - name: ghost
+        label: Felix
+        type: object
+        fields:
+          - name: name
+            type: string
+          - name: bio
+            type: text
+          - name: location
+            type: string
+          - name: picture
+            type: image
+          - name: twitter
+            type: string
+          - name: instagram
+            type: string
+          - name: facebook
+            type: string
+          # Listed so they're kept when the profile is saved
+          - name: username
+            type: string
+            hidden: true
+          - name: url
+            type: string
+            hidden: true
+          - name: url_full
+            type: string
+            hidden: true
+          - name: cover
+            type: boolean
+            hidden: true
