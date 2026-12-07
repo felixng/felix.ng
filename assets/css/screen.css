@@ -1951,8 +1951,6 @@ Usage (In Ghost editor):
 /* 11. Custom Header
 /* ---------------------------------------------------------- */
 .felix {
-    background: linear-gradient(80deg, #ffffff 38%, var(--brand-1) 38%, var(--brand-2) 62%, #ffffff 62%);
-
     color: var(--darkgrey);
     text-align: center;
     margin: 0.5em 0 0.2em 0;
@@ -1962,8 +1960,28 @@ Usage (In Ghost editor):
     text-rendering: optimizeLegibility;
 }
 
-@media (max-width: 650px) {
-    .felix {
-        background: linear-gradient(80deg, #ffffff 23%, var(--brand-1) 23%, var(--brand-2) 77%, #ffffff 77%);
-    }
+/* Shrinks to the title's width, so the band below follows the text length */
+.felixng {
+    display: inline-block;
+    position: relative;
+    z-index: 0;
+}
+
+.felixng,
+.felixng:hover {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Band stops short of both ends, so the title always sticks out */
+.felixng::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0.5em;
+    bottom: 0;
+    left: 0.5em;
+    z-index: -1;
+    background: linear-gradient(to right, var(--brand-1), var(--brand-2));
+    transform: skewX(10deg);
 }
