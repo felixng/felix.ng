@@ -1,12 +1,14 @@
 ghost:
-  username: felixng
   name: Felix Ng
-  location: London, UK
-  url_full: https://felix.ng/
-  url: felix.ng
-  bio: London based developer.  Amateur dancer, tumbler and mover in general.
+  bio: >-
+    London based developer, often found in Hong Kong and Kyoto. Amateur dancer,
+    tumbler and mover in general.
+  location: London, Hong Kong, Kyoto
   picture: assets/images/felix.png
-  facebook: nfelix
   twitter: hellofelixng
-  instagram: hellofelixng
-  cover: False
+  instagram: hellofelix__
+  facebook: ""
+  username: felixng
+  url: felix.ng
+  url_full: https://felix.ng/
+  cover: false
