@@ -8,6 +8,9 @@ language: 'en-uk'
 baseurl: /
 
 # Website info
+# title, short_title and description are edited in Pages CMS ("Site settings"),
+# stored in _data/settings.yml and applied by _plugins/site-settings.rb.
+# The values below are only fallbacks for when a setting is left blank.
 short_title: '@hellofelixng'
 title: Felix Ng | London based Developer
 description: 

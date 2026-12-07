@@ -121,6 +121,25 @@ content:
         options:
           language: markdown
 
+  - name: settings
+    label: Site settings
+    type: file
+    path: _data/settings.yml
+    fields:
+      - name: title
+        label: Site title
+        type: string
+        required: true
+        description: Shown in the footer, browser tab, social share previews and RSS feed
+      - name: short_title
+        label: Short title
+        type: string
+        description: The small text in the top-left corner, e.g. @hellofelixng
+      - name: description
+        label: Site description
+        type: text
+        description: Used by search engines and social share previews
+
   - name: navigation
     label: Navigation
     type: file

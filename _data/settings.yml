@@ -1,0 +1,5 @@
+# Site-wide text, edited in Pages CMS under "Site settings".
+# Applied over _config.yml by _plugins/site-settings.rb.
+title: Felix Ng | London based Developer
+short_title: '@hellofelixng'
+description: ''
