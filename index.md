@@ -24,6 +24,4 @@ Recently started
 
 #### 🏋 What else do I do?
 
-I code and I travel. I go to theatre, a lot. I also dance, tumble and practise [handbalancing](http://thecircusdictionary.com/moves/?category=hand-balance){:target="_blank"}.
-
-Trying to bulk up, as well as keeping and/or improving my mobility so that I can continue doing these things.
+I code and I travel. I go to theatre, a lot. I also tran calisthenics and handstand, used to dance and tumble.
