@@ -22,4 +22,6 @@ Previously, attempted [Circusbase](https://circusbase.com){:target="_blank"} a c
 
 #### 🏋 What else do I do?
 
-I code and I travel. I go to theatre, a lot. I also tran calisthenics and handstand, used to dance and tumble.
+🧑‍🔧 I build things and I travel. I go to theatre, a lot. I also tran calisthenics and handstand, used to dance and tumble.
+
+📺 and spend way too much time streaming shows.
