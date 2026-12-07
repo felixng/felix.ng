@@ -67,7 +67,7 @@ content:
 
   - name: now
     label: Now updates
-    description: index.md is the live /now page; dated files are older updates.
+    description: The entry with the latest date is shown at /now. Add a new entry to post an update.
     type: collection
     path: now
     filename: "{day}{month}{year}.md"
